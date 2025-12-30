@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apex Agency | Revenue Engineering</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --bg-color: #030404;
+        --emerald: #00a878;
+        --emerald-glow: rgba(0, 168, 120, 0.4);
+      }
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: var(--bg-color);
+        color: #ffffff;
+        margin: 0;
+        -webkit-font-smoothing: antialiased;
+      }
+      .serif-italic {
+        font-family: 'Playfair Display', serif;
+        font-style: italic;
+      }
+      .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+      }
+      .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      .glow-green {
+        text-shadow: 0 0 30px var(--emerald-glow);
+      }
+      .btn-green {
+        background-color: var(--emerald);
+        transition: all 0.3s ease;
+      }
+      .btn-green:hover {
+        background-color: #00c08a;
+        transform: translateY(-1px);
+        box-shadow: 0 10px 25px -5px var(--emerald-glow);
+      }
+      .grainy-bg {
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        opacity: 0.03;
+        pointer-events: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+</head>
+  <body class="relative overflow-x-hidden">
+    <div class="fixed inset-0 grainy-bg z-50"></div>
+    <div id="root"></div>
+  </body>
+</html>
